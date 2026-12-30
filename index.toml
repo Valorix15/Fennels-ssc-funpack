@@ -809,8 +809,8 @@ hash = "57151ba8c12fe18ab7086ee48649b75d063744bd4ac5930bc783a9c711a5105e"
 metafile = true
 
 [[files]]
-file = "mods/coldsweat_sscurse-1.0.8.jar"
-hash = "a1388229dc3af3149ae470e13efe2801f24feae47402d0aa93dbd272661831ec"
+file = "mods/coldsweat_sscurse-1.0.9.jar"
+hash = "eca0154bedbb4be0c047a6805654ab2dde739c9d1afcd2443b5ea38a07c98aa6"
 
 [[files]]
 file = "mods/collective.pw.toml"
