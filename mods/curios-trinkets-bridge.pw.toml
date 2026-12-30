@@ -1,0 +1,13 @@
+name = "Curios Trinkets Bridge"
+filename = "curio_trinkets_bridge-1.0.0-beta.jar"
+side = "both"
+
+[download]
+hash = "c38ea2e3708f73e72dcb3a841868052a06ea1c60a5714965c739a3f805057099f333793d0b2d9338d4e631c7cdc2a0159b8ae04db5dd4844e2799f20c4baa949"
+hash-format = "sha512"
+mode = "url"
+url = "https://cdn.modrinth.com/data/QbOxOdVg/versions/wKNZ1kR8/curio_trinkets_bridge-1.0.0-beta.jar"
+
+[update.modrinth]
+mod-id = "QbOxOdVg"
+version = "wKNZ1kR8"

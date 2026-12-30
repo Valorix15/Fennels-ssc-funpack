@@ -1,0 +1,13 @@
+name = "Construction Wands Creatifyed"
+filename = "Construction_Wands_Creatifyed_v1.zip"
+side = "client"
+
+[download]
+hash = "3f25f761554f964b1be8f566dee277eae0d2e848660e79c314c081aa25db78794272c1b95dcc792d51afb373e24f6302f8291291995cf1d8ed075368fc5646a0"
+hash-format = "sha512"
+mode = "url"
+url = "https://cdn.modrinth.com/data/qEOSTnVx/versions/qcLpKgVb/Construction_Wands_Creatifyed_v1.zip"
+
+[update.modrinth]
+mod-id = "qEOSTnVx"
+version = "qcLpKgVb"

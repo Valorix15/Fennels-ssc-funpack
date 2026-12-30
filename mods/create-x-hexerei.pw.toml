@@ -1,0 +1,12 @@
+name = "Create x Hexerei"
+filename = "create_x_hexerei-1.0.0-mc1.20.1-forge.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "1c0e0cc28520eb87769c750f63b916bf05398009"
+mode = "metadata:curseforge"
+
+[update.curseforge]
+file-id = 10335239
+project-id = 1877508

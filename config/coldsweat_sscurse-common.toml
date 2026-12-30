@@ -1,0 +1,30 @@
+#Grants Cold Sweat insulation from the player's current Shape Shifter Curse form.
+#Per-form values live in data/<namespace>/sscurse_insulation/.
+#Points use the same scale as Cold Sweat 2.4.5 armor insulation.
+#With insulation strength 1, positive N multiplies that direction's body-temperature
+#change by 10^(-N/40). Negative N multiplies it by 1 + |N|/20.
+#When false, form insulation is not applied. Attribute modifiers are removed.
+#The rate modifier stays attached and contributes nothing.
+enabled = true
+#Multiplies every datapack cold and heat value. Negative values swap protection into vulnerability.
+#After this scale and Cold Sweat's insulation strength, the points that enter the rate formula
+#are clamped to +/-4000 so the power and the attribute conversion stay finite.
+#Range: -20.0 ~ 20.0
+insulation_scale = 1.0
+#How often to re-read the current form, in ticks. 20 ticks is one second.
+#Range: 1 ~ 200
+refresh_interval_ticks = 10
+#Cold insulation used when the current form has no datapack entry.
+#Range: -100.0 ~ 100.0
+unknown_form_cold = 0.0
+#Heat insulation used when the current form has no datapack entry.
+#Range: -100.0 ~ 100.0
+unknown_form_heat = 0.0
+#When true, once a second this add-on removes Shape Shifter Curse's own biome-temperature
+#powers: the snow fox and Avali max-health cuts, the reverse-thermometer charm's climate
+#powers (including its apoli:multiple children), and the six Tough as Nails temperature shifts.
+#Instinct, fire, lava, sunlight, moisture, and thirst powers are left in place.
+#Cold Sweat insulation values are not changed. If the Fabric Apoli classes are missing,
+#the removal logs one warning and does nothing.
+disableNativeTemperature = true
+

@@ -1,0 +1,13 @@
+name = "Create: AlcoCraft+"
+filename = "alcocraftpluscreate-1.0.0-beta.jar"
+side = "both"
+
+[download]
+hash = "03772d1e353c1a1208cb507414839ab014eec6b4030d48a3857a9a67560c91afba468e781965e2034aab03b1ee2e18c29949efc81aaf8ffb1999c02576f55c04"
+hash-format = "sha512"
+mode = "url"
+url = "https://cdn.modrinth.com/data/yMRHYzX9/versions/XYDUp7Jp/alcocraftpluscreate-1.0.0-beta.jar"
+
+[update.modrinth]
+mod-id = "yMRHYzX9"
+version = "XYDUp7Jp"

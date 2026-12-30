@@ -1,0 +1,12 @@
+name = "High Altitude No Chunks"
+filename = "high_altitude_no_chunks-1.0.0-mc1.20.1-forge.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "73bc1ddf520110ed48b725337ac8e083955bab84"
+mode = "metadata:curseforge"
+
+[update.curseforge]
+file-id = 10058859
+project-id = 1853404

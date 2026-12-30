@@ -1,0 +1,13 @@
+name = "Leawind's Third Person"
+filename = "leawind_third_person-3.0.3-beta+forge-1.20.1.jar"
+side = "client"
+
+[download]
+hash = "5cb03d067194b21aab4624e0057deaad48d9c6049901c389dde7c73beacedb1f466a2c0550c60bd84615173758858f2141ce2952c3bc9be116826d103c2b2e76"
+hash-format = "sha512"
+mode = "url"
+url = "https://cdn.modrinth.com/data/S3D3QF0M/versions/GQLUkudi/leawind_third_person-3.0.3-beta%2Bforge-1.20.1.jar"
+
+[update.modrinth]
+mod-id = "S3D3QF0M"
+version = "GQLUkudi"

@@ -1,0 +1,12 @@
+name = "JEI Trade"
+filename = "jei_trade-1.0.3-1.20.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "be03c35702b6dd6d322b338a0190d8efbe5b8f06"
+mode = "metadata:curseforge"
+
+[update.curseforge]
+file-id = 9885598
+project-id = 1641894

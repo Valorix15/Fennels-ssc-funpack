@@ -1,0 +1,13 @@
+name = "Create: Enchantment Industry"
+filename = "create-enchantment-industry-2.5.4c.jar"
+side = "both"
+
+[download]
+hash = "544d027975e7dee6ec6c248c1c98ca320aee9bd66dc42d25c234bc7d50110e65765f2ae34ffa506a2bdfb09c3a47f2a0810981dc4e1744b827b48e0d14dbfc47"
+hash-format = "sha512"
+mode = "url"
+url = "https://cdn.modrinth.com/data/JWGBpFUP/versions/pWJRbJwG/create-enchantment-industry-2.5.4c.jar"
+
+[update.modrinth]
+mod-id = "JWGBpFUP"
+version = "pWJRbJwG"

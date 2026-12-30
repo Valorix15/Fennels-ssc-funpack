@@ -1,0 +1,9 @@
+name = "Coven Serverside Tweaks"
+filename = "coven_serverside_tweaks-1.1.0.jar"
+side = "server"
+
+[download]
+hash = "0b05f08c8c173d25a0cf6a2c64143a5a0d4765fde681e197ba2889fd5faa871b"
+hash-format = "sha256"
+mode = "url"
+url = "https://raw.githubusercontent.com/Valorix15/Fennels-ssc-funpack/main/mods/coven_serverside_tweaks-1.1.0.jar"

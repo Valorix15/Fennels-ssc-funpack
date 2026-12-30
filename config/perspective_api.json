@@ -1,0 +1,19 @@
+{
+  "manager.switcher": "perspective_api.orbit_switcher",
+  "transition.duration_ms": 260.0,
+  "sections": {
+    "perspective_api.orbit_switcher": {
+      "wheel_hint_completed": true,
+      "editor_hint_completed": true,
+      "selected": [
+        "perspective_api.first_person",
+        "leawind_third_person.third_person"
+      ],
+      "disabled": [
+        "perspective_api.third_person_back",
+        "perspective_api.third_person_front"
+      ]
+    }
+  },
+  "manager.current": "leawind_third_person.third_person"
+}

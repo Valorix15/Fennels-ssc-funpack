@@ -1,0 +1,12 @@
+name = "Create: Lavaworks"
+filename = "create-lavaworks-1.20.1-1.0.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "7dd38e5b4f28e124eb72b27c9a5e536ef19b1f8e"
+mode = "metadata:curseforge"
+
+[update.curseforge]
+file-id = 8923494
+project-id = 1700182

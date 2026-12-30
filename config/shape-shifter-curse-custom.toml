@@ -1,0 +1,15 @@
+auto_sync_config = true
+enable_server_modify_FCD_config = true
+enable_form_default_color_system = true
+auto_sync_color_config = true
+keep_original_skin = true
+enable_form_color = false
+primaryColor = -1
+accentColor1Color = -1
+accentColor2Color = -1
+eyeColorA = -16777216
+eyeColorB = -16777216
+primaryGreyReverse = false
+accent1GreyReverse = false
+accent2GreyReverse = false
+enable_form_random_sound = true

@@ -1,0 +1,13 @@
+# Files that should not be installed into Minecraft instances
+.gitignore
+.gitattributes
+README.md
+*.md
+docs/
+scripts/
+.github/
+
+# Server-only jar is installed from metadata (side = server).
+# Keep the jar in git so GitHub raw can serve it, but do not also
+# index it as an internal file (internal files install on both sides).
+mods/coven_serverside_tweaks-1.1.0.jar

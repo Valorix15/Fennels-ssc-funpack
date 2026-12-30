@@ -1,0 +1,14 @@
+
+[fluids]
+	#Allow Create Spouts to fill Hexerei Mixing Cauldrons directly.
+	enableCauldronSpouting = true
+	#Maximum mB transferred per Spout pour into a Mixing Cauldron.
+	#Range: 50 ~ 2000
+	spoutTransferMb = 250
+
+[processing]
+	#Allow Encased Fans blowing through Campfires/Fire (Bulk Smoking) to dry Hexerei Drying Rack herbs and items.
+	enableFanDrying = true
+	#Allow Mechanical Harvesters to harvest mature Hexerei herbs (Belladonna, Mandrake, Mugwort, Yellow Dock).
+	enableHarvesterHerbs = true
+

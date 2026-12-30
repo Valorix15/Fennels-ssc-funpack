@@ -1,0 +1,12 @@
+name = "Inventory Tweaks Remaked"
+filename = "inventorytweaksremaked-forge-neoforge-1.20.1-1.1.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "9fddfdcac4389051ee16dabab0458ae1da6ca8fa"
+mode = "metadata:curseforge"
+
+[update.curseforge]
+file-id = 9887214
+project-id = 1832205

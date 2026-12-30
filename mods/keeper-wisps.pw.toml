@@ -1,0 +1,12 @@
+name = "Keeper Wisps"
+filename = "keeper-wisps-1.0.4-1.20.1-forge.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "c956383ac25ad7d1398683f1013f171d5f34f434"
+mode = "metadata:curseforge"
+
+[update.curseforge]
+file-id = 10200431
+project-id = 1704756

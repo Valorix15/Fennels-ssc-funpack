@@ -1,0 +1,12 @@
+name = "Concatenated Additions - Artefacts"
+filename = "concatenatedadditionsartefacts-1.5.3-forge-1.20.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "0d2145f5794c152f7392886bf8b0b864a869fdf6"
+mode = "metadata:curseforge"
+
+[update.curseforge]
+file-id = 10614829
+project-id = 1604329

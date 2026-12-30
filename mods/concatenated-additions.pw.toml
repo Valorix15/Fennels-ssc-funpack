@@ -1,0 +1,12 @@
+name = "Concatenated Additions: Core"
+filename = "concatenatedadditionscore-1.4.2-forge-1.20.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "db42267a525018722bb58f4de8cb264b72e4ad59"
+mode = "metadata:curseforge"
+
+[update.curseforge]
+file-id = 9061543
+project-id = 1467322

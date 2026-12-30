@@ -1,0 +1,13 @@
+name = "Rich Translatable Text"
+filename = "RichTranslatableText-Forge-1.20.1-1.0.2.jar"
+side = "both"
+
+[download]
+hash = "4837127efc37f6531facdc6cd18c2d7fffb0390c5915512658c42939c46c7841b64eaf10d5195a5b1ccb69f59bee7e2d5482b9db2a36e6ebd1639dbf323bb9ec"
+hash-format = "sha512"
+mode = "url"
+url = "https://cdn.modrinth.com/data/lsftIqGA/versions/Tw3r8yq3/RichTranslatableText-Forge-1.20.1-1.0.2.jar"
+
+[update.modrinth]
+mod-id = "lsftIqGA"
+version = "Tw3r8yq3"

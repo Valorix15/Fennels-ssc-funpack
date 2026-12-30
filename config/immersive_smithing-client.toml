@@ -1,0 +1,83 @@
+
+[tooltips]
+	#Show raw 0-100 scores in the detailed (Shift) quality tooltip.
+	showNumericQualityScores = false
+
+#Working at a station
+[camera]
+	#CINEMATIC: using a station for hands-on work flies the camera to its framed work view (stations side
+	#by side are reached with the movement keys). WORLD: no camera movement at all; work with ordinary clicks.
+	#Every mode reaches the same quality.
+	#Allowed Values: CINEMATIC, WORLD
+	mode = "CINEMATIC"
+	#Speed of the camera's flights into and out of a work view, over to a station beside it and to
+	#the fitting close-up. 0 cuts directly.
+	#Range: 0.0 ~ 3.0
+	transitionSpeed = 1.0
+	#The side the work view's camera and status panel favour; LEFT mirrors them for left-handed play.
+	#Allowed Values: RIGHT, LEFT
+	side = "RIGHT"
+	#Field of view of the work view, in degrees. Your saved FOV is never changed.
+	#Range: 30 ~ 90
+	fov = 55
+
+#Accessibility. These options only change presentation; they never widen what counts as a valid action.
+[accessibility]
+	reducedScreenShake = false
+	reducedFlashes = false
+	#Allowed Values: NORMAL, REDUCED, MINIMAL
+	particleAmount = "NORMAL"
+	#High-contrast work guides: outlined chalk marks and solid heat bars. (Key kept from the old minigames.)
+	highContrastMinigames = false
+	#Thicker guide marks and a larger cursor. What counts as a part of the piece is unchanged.
+	largeMinigameTargets = false
+	#Use a blue/orange palette for heat and guides instead of green/red. Heat is always also named in words.
+	colorblindSafeTargets = false
+	#Readiness cues: a short sound when a billet is ready to draw, a piece too cold to work or a quench done.
+	timingCueSounds = true
+	#Volume of those cues.
+	#Range: 0.0 ~ 1.0
+	soundCueVolume = 0.8
+	#How long a work result ("Too cold", "Overworked") stays readable beside the piece, in milliseconds.
+	#Range: 500 ~ 10000
+	feedbackLabelMs = 2500
+	#No camera flights (direct cuts), no camera shake, no follow shots and no extra tool sway.
+	reducedMotion = false
+	#Chalk marks, socket cues and the outline of the part under the cursor.
+	showWorkGuides = true
+	#Show numbers (heat, progress per part, quench time) in the work status.
+	expandedStatus = false
+	#Holding a button keeps a piece in the water or on the wheel. Off: press once to start, again to stop.
+	holdToAct = true
+	#Volume of station work sounds (impacts, bellows, hiss, scrape).
+	#Range: 0.0 ~ 1.0
+	effectSoundVolume = 1.0
+	#Show station messages (what a station needs, errors) above the hotbar, where they stay for
+	#noticeSeconds and several can show at once. Off: the vanilla action bar, which the next message replaces.
+	stationNotices = true
+	#How long a station message stays above the hotbar.
+	#Range: 2 ~ 60
+	noticeSeconds = 8
+
+#Presentation of the work: how the smith's body, the stations and the tutorials move. Presentation only:
+#every setting reaches the same actions, quality and costs, and other players are unaffected.
+[presentation]
+	#The smith's body animations, for you and other players: FULL, REDUCED (short, small motions without
+	#sway) or DISABLED (the plain arm swing, as without animations).
+	#Allowed Values: FULL, REDUCED, DISABLED
+	workAnimations = "FULL"
+	#Moving parts of the stations and tools (bellows, grinding wheel, tongs' jaws, the work tools):
+	#FULL, or REDUCED (smaller, shorter movements; open, gripping, raised and lowered stay distinct).
+	#Allowed Values: FULL, REDUCED
+	stationMotion = "FULL"
+	#Camera motion in the smithing tutorials: NORMAL, or REDUCED (no camera turns).
+	#Allowed Values: NORMAL, REDUCED
+	tutorialMotion = "NORMAL"
+
+#Pattern book
+[patternBook]
+	#Recipe ids starred in the pattern book; shown first.
+	favorites = []
+	#The last pattern chosen, offered as "Repeat last". The server checks it again.
+	lastPattern = "immersive_smithing:smithing/netherite_pickaxe"
+

@@ -1,0 +1,8 @@
+
+[general]
+	#Y-level above which (player Y > heightThreshold) vanilla chunks are neither loaded nor sent to the player, including the chunk the player is in.
+	#Range: -10000.0 ~ 1000000.0
+	heightThreshold = 1500.0
+	#Keep vehicles ridden by players ticking on the server above heightThreshold even when their chunk is unloaded (prevents planes/rockets from freezing midair).
+	keepPlayerVehiclesTicking = true
+

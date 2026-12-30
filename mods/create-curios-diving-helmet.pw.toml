@@ -1,0 +1,12 @@
+name = "Create: Curios Diving Helmet"
+filename = "create_curios_diving_helmet-forge-1.20.1-1.0.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "a9524290b8fbb163e142b08901be5f13520282d6"
+mode = "metadata:curseforge"
+
+[update.curseforge]
+file-id = 9187727
+project-id = 1745866

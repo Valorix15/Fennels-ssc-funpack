@@ -1,0 +1,12 @@
+name = "I Do Not Feel Like Something Is Chasing Me"
+filename = "shut_up_please-0.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "24db72f8b334f8eafcf24ed6cc6cb762bd2243b8"
+mode = "metadata:curseforge"
+
+[update.curseforge]
+file-id = 8308926
+project-id = 1585799

@@ -1,0 +1,12 @@
+name = "Create: Better Villager (Fabric/Forge/NeoForge)"
+filename = "create_better_villagers-forge-1.20.1-2.1.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "8d40f6e9146fcd0e864fef8fd3970de3dcb455a8"
+mode = "metadata:curseforge"
+
+[update.curseforge]
+file-id = 10430999
+project-id = 1108525

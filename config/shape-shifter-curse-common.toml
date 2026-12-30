@@ -1,0 +1,17 @@
+transformativeBatSpawnChance = 0.5
+transformativeAxolotlSpawnChance = 1.0
+transformativeOcelotSpawnChance = 0.67
+transformativeWolfSpawnChance = 0.5
+transformativeSpiderSpawnChance = 0.5
+curseMoonPhase = [1, 5]
+allowSleepInCursedMoon = false
+enableCursedMoonTransform = true
+disableAllDebug = false
+enableDebugCommand = false
+enableFullStackUpgrade = true
+enableFoodHabitSystem = true
+immediatelyTransform = false
+enableInitialForm = false
+initialFormIds = ["shape-shifter-curse:original_before_enable:1"]
+statusPotionWithCurse = false
+witchPotionForPreBook = false
