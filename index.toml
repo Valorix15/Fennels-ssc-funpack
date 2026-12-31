@@ -1404,8 +1404,8 @@ file = "mods/ssc-extras-1.38.73-modified-ssc-1.10.3-compat-r2.jar"
 hash = "691dca91fc628a37cc2726f3d36f46c01ce4c8759b7ab6973e8881ac7fd8d8f1"
 
 [[files]]
-file = "mods/ssc_misc_accessories-1.1.0.jar"
-hash = "5936f9e20849fb913ff9956d39ba420f52b130c69845ab5ceb642cf9fcd56a27"
+file = "mods/ssc_misc_accessories-1.1.1.jar"
+hash = "a96aeb8642a399969a6a9f0e34fdd65c6cd3b5dc6328541c8b78e161384d52b8"
 
 [[files]]
 file = "mods/supermartijn642s-config-lib.pw.toml"

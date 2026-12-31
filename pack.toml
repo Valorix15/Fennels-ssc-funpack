@@ -1,12 +1,12 @@
 name = "Fennel's SSC Custom Funpack"
 author = "Fennel"
-version = "1.0.1"
+version = "1.0.2"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "c8ef2cadc5e88d23ce7691ea75dd6b77b6f16553c1e30fb00d9f4a628897d97c"
+hash = "f4eeb9e381b6e92eb25d8ec057cce2da0331ca6e881f378121db619eb61236c6"
 
 [versions]
 forge = "47.4.32"
